@@ -1,1 +1,1 @@
-* [May 1 to May 15, 2017](Sprints: 2017-05-01 to 2017-05-15)
+* [May 1 to May 15, 2017](Sprints: May 1 to May 15, 2017)
