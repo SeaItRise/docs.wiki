@@ -1,1 +1,1 @@
-* [May 1 to May 15, 2017](Sprints: May 1 to May 15, 2017)
+* [May 1 to May 15, 2017](https://github.com/SeaItRise/docs/wiki/Sprints:-May-1-to-May-15,-2017)
