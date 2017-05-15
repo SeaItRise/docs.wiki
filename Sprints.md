@@ -1,4 +1,4 @@
-[Wiki](Home) ▸ **Sprints** ▸ May 1 to May 15, 2017
+[Wiki](Home) ▸ [Sprints](Sprints) ▸ May 1 to May 15, 2017
 # May 1 to May 15, 2017
 
 ## Goal
