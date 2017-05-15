@@ -3,13 +3,13 @@
 ## v 0.2 June 15, 2017
 ### Feature Set
 * smartphone
-** compiled via Unity. 
-** uses "live" camera, with AR overlay of some type, ideally with orientation information
-** uses GPS signal if available
-** stretch: Map view?
-** stretch: map pin
-** stretch: take photograph, add orientation info
-** stretch: upload photograph 
+ * compiled via Unity. 
+ * uses "live" camera, with AR overlay of some type, ideally with orientation information
+ * uses GPS signal if available
+ * stretch: Map view?
+ * stretch: map pin
+ * stretch: take photograph, add orientation info
+ * stretch: upload photograph 
 
 ## v 0.5 July 30, 2017
 
